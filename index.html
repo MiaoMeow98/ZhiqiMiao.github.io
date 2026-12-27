@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Zhiqi Miao">
+  <meta name="description" content="Zhiqi Miao, PhD candidate at the University of Groningen. Research on data-efficient visual learning, few-shot action recognition, and efficient video foundation models.">
+  <title>Zhiqi Miao | University of Groningen</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="introduction" aria-labelledby="name">
+      <h1 id="name">Zhiqi Miao</h1>
+      <img class="portrait" src="assets/zhiqi-miao.jpg" width="960" height="1082" alt="Zhiqi Miao in Gran Canaria, Spain" fetchpriority="high">
+      <div class="biography">
+        <p>I am a PhD candidate in Computer Science at the <strong>University of Groningen</strong> in the Netherlands. I work in the Intelligent Systems group at the Bernoulli Institute, supervised by Prof. Nicolai Petkov, Dr. Jiapan Guo, and Dr. Estefanía Talavera.</p>
+        <p>My research focuses on <strong>data-efficient visual learning</strong>. How can a model recognize a new object or action from just a few labeled examples? I study how depth and motion help models identify the visual details that matter for each task.</p>
+        <nav class="contact-links" aria-label="Contact and research materials">
+          <a href="mailto:z.miao@rug.nl">z.miao@rug.nl</a>
+          <a href="https://www.linkedin.com/in/zhiqimiao-rug" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="assets/Zhiqi_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+          <a href="assets/Zhiqi_WACV_DC.pdf" target="_blank" rel="noopener">WACV 2027 Doctoral Consortium (PDF)</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="news-heading">
+      <h2 id="news-heading">News</h2>
+      <ul class="news-list">
+        <li><span class="event">WACV 2027</span><span>Two first-author papers accepted on few-shot <a href="#geotram">action recognition (GeoTRAM)</a> and <a href="#dafic">image classification (DAFIC)</a>.</span></li>
+        <li><span class="event">ECCV 2026</span><span><a href="#tensiontrac">TensionTRAC</a> was selected for an oral presentation at the Medical Video Understanding Workshop.</span></li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Publications</h2>
+      <article class="publication" id="geotram" aria-labelledby="geotram-title">
+        <a class="publication-figure" href="assets/geotram.jpg" aria-label="Enlarge the GeoTRAM diagram">
+          <img src="assets/geotram.jpg" width="691" height="376" alt="Depth maps add a depth coordinate to each point along a 2D trajectory.">
+        </a>
+        <div>
+          <h3 id="geotram-title">Geometry-Aware Trajectory State Modeling for Few-Shot Action Recognition</h3>
+          <p class="authors"><strong>Zhiqi Miao</strong>, Marko Haralović, Stanislav Levendeev, Sarvesh Angadi, Jannatul Ferdous, Dan-Cristian Ploesteanu, Jiapan Guo, Estefanía Talavera</p>
+          <p class="venue">WACV 2027</p>
+          <p class="summary">GeoTRAM combines 2D point tracks with depth estimates to capture how points move through space over time.</p>
+        </div>
+      </article>
+
+      <article class="publication" id="dafic" aria-labelledby="dafic-title">
+        <a class="publication-figure" href="assets/dafic.jpg" aria-label="Enlarge the DAFIC diagram">
+          <img src="assets/dafic.jpg" width="714" height="323" loading="lazy" alt="Depth helps the model distinguish a toucan from the surrounding leaves, branch, and fence.">
+        </a>
+        <div>
+          <h3 id="dafic-title">Depth-guided Geometric Adaptation for Few-shot Image Classification</h3>
+          <p class="authors"><strong>Zhiqi Miao</strong>, Estefanía Talavera, Weichuan Zhang, Jiapan Guo</p>
+          <p class="venue">WACV 2027</p>
+          <p class="summary">DAFIC uses depth to help a classifier focus on image patches that belong to the object and discount distracting background details.</p>
+        </div>
+      </article>
+
+      <article class="publication" id="tensiontrac" aria-labelledby="tensiontrac-title">
+        <a class="publication-figure" href="assets/tensiontrac.jpg" aria-label="Enlarge the TensionTRAC illustration">
+          <img src="assets/tensiontrac.jpg" width="419" height="370" loading="lazy" alt="Motion vectors show local tissue deformation under tension in a surgical video.">
+        </a>
+        <div>
+          <h3 id="tensiontrac-title">Beyond Instrument Motion: Recognizing Tissue Tension Toward Surgical Skill Assessment</h3>
+          <p class="authors">Marko Haralović*, <strong>Zhiqi Miao*</strong>, Alexander Machiel Bont, Jiapan Guo, Frans van Workum, Estefanía Talavera <span class="note">(* equal contribution)</span></p>
+          <p class="venue">ECCV 2026 · Medical Video Understanding Workshop · Oral</p>
+          <p class="summary">TensionTRAC examines how tissue deforms in surgical videos to recognize tension, a cue for assessing surgical skill.</p>
+        </div>
+      </article>
+
+      <article class="publication" aria-labelledby="aaa-title">
+        <div class="earlier-work">
+          <h3 id="aaa-title">Deep Learning-Based Technique for Classification of Abdominal Aortic Aneurysm (AAA) in CT-Scan Images</h3>
+          <p class="authors"><strong>Zhiqi Miao</strong>, Worapan Kusakunniran, Thanongchai Siriapisith, Pairash Saiviroonporn</p>
+          <p class="venue">IEEE Region 10 Conference (TENCON) 2022</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="ongoing-heading">
+      <h2 id="ongoing-heading">Ongoing Research</h2>
+      <p><strong>Discriminative spatiotemporal modeling.</strong> I study which fine-grained motion cues transfer from video foundation models to action recognition tasks with few labeled examples.</p>
+      <p><strong>Adaptive spatiotemporal tokenization.</strong> I explore how to adapt video tokens to each recognition task, compressing redundant information while preserving details that distinguish similar actions.</p>
+    </section>
+
+    <section class="section" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <div class="entry">
+        <div>
+          <h3>University of Groningen</h3>
+          <p>PhD in Computer Science · Groningen, Netherlands</p>
+          <p class="note">Expected graduation in November 2027</p>
+        </div>
+        <p class="dates">Nov 2023 – Present</p>
+      </div>
+      <div class="entry">
+        <div>
+          <h3>Mahidol University</h3>
+          <p>MSc in Computer Science · Nakhon Pathom, Thailand</p>
+          <p class="note">Supervised by Prof. Worapan Kusakunniran</p>
+        </div>
+        <p class="dates">Jan 2021 – Mar 2023</p>
+      </div>
+      <div class="entry">
+        <div>
+          <h3>Shenyang Normal University</h3>
+          <p>BSc in Computer Science and Technology · Shenyang, China</p>
+          <p class="note">Supervised by Prof. Liying Bian</p>
+        </div>
+        <p class="dates">Sep 2016 – Jun 2020</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Research &amp; Industry Experience</h2>
+      <div class="entry">
+        <div>
+          <h3>PhD Researcher · University of Groningen</h3>
+          <p>Alongside my work on few-shot recognition, I collaborate on projects exploring diffusion-based hyperbolic adaptation and frequency-based representations for visual learning.</p>
+        </div>
+        <p class="dates">Nov 2023 – Present</p>
+      </div>
+      <div class="entry">
+        <div>
+          <h3>Image Processing and Deep Learning Algorithm Intern · PVmed Ltd.</h3>
+          <p>In Guangzhou, China, I co-developed U-Net models for 2D and 3D segmentation of head and neck CT scans. I also worked on 3D point cloud reconstruction and tested binocular vision and tracking components for a surgical robot.</p>
+        </div>
+        <p class="dates">Apr 2021 – Oct 2021</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="service-heading">
+      <h2 id="service-heading">Teaching &amp; Academic Service</h2>
+      <p><strong>Teaching assistant</strong> for Pattern Recognition in Computer Science at the University of Groningen.</p>
+      <p><strong>Reviewer</strong> for <em>Health Information Science and Systems</em>, ICPR 2026, the ECCV 2026 Video4Real Workshop, and VISAPP 2027.</p>
+    </section>
+  </main>
+</body>
+</html>
