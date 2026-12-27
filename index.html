@@ -4,19 +4,55 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Zhiqi Miao">
-  <meta name="description" content="Zhiqi Miao, PhD candidate at the University of Groningen. Research on data-efficient visual learning, few-shot action recognition, and efficient video foundation models.">
+  <meta name="description" content="Zhiqi Miao, PhD candidate at the University of Groningen. Research on data-efficient visual learning, few-shot learning, spatiotemporal modeling, and efficient visual representations.">
   <title>Zhiqi Miao | University of Groningen</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Publication links: compact, accessible, and independent of icon libraries. */
+    .publication-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem 1rem;
+      margin-top: 0.4rem;
+    }
+    .publication-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.9em;
+      font-weight: 500;
+    }
+    .publication-links svg {
+      width: 1.05em;
+      height: 1.05em;
+      flex: none;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
 </head>
 <body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden">
+    <symbol id="icon-paper" viewBox="0 0 24 24">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+      <path d="M14 2v6h6M8 13h8M8 17h8"/>
+    </symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24">
+      <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/>
+    </symbol>
+  </svg>
   <main class="page">
     <header class="introduction" aria-labelledby="name">
       <h1 id="name">Zhiqi Miao</h1>
       <img class="portrait" src="assets/zhiqi-miao.jpg" width="960" height="1082" alt="Zhiqi Miao in Gran Canaria, Spain" fetchpriority="high">
       <div class="biography">
-        <p>I am a 4th year PhD student in Intelligent Systems group, Bernoulli Institute of <strong>University of Groningen</strong>, Netherlands, supervised by Prof. Nicolai Petkov(https://scholar.google.com/citations?user=cmSmtocAAAAJ&hl=en), Dr. Jiapan Guo (https://www.rug.nl/staff/j.guo/), and Dr. Estefanía Talavera (https://estefaniatalavera.github.io).</p>
-        <p>My research focuses on <strong>Data-efficient/Few-shot visual learning</strong>. How can we represent, preserve, and adapt task-relevant visual information for generalization under limited supervision?</p>
+        <p>I am a fourth-year PhD candidate in the Intelligent Systems group at the Bernoulli Institute, <strong>University of Groningen</strong>, the Netherlands, supervised by <a href="https://scholar.google.com/citations?user=cmSmtocAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Prof. Nicolai Petkov</a>, <a href="https://www.rug.nl/staff/j.guo/" target="_blank" rel="noopener noreferrer">Dr. Jiapan Guo</a>, and <a href="https://estefaniatalavera.github.io" target="_blank" rel="noopener noreferrer">Dr. Estefanía Talavera</a>.</p>
+        <p>My research focuses on <strong>data-efficient visual learning</strong>, with a particular interest in few-shot learning, spatiotemporal modeling, and efficient visual representations. How can we represent, preserve, and adapt task-relevant visual information for effective generalization under limited supervision and computational constraints?</p>
         <nav class="contact-links" aria-label="Contact">
           <a href="mailto:z.miao@rug.nl">z.miao@rug.nl</a>
           <a href="https://www.linkedin.com/in/zhiqimiao-rug" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -42,6 +78,14 @@
           <h3 id="geotram-title">Geometry-Aware Trajectory State Modeling for Few-Shot Action Recognition</h3>
           <p class="authors"><strong>Zhiqi Miao</strong>, Marko Haralović, Stanislav Levendeev, Sarvesh Angadi, Jannatul Ferdous, Dan-Cristian Ploesteanu, Jiapan Guo, Estefanía Talavera</p>
           <p class="venue">WACV 2027</p>
+          <div class="publication-links" aria-label="GeoTRAM resources">
+            <a href="https://arxiv.org/abs/2610.38482" target="_blank" rel="noopener noreferrer" aria-label="GeoTRAM paper on arXiv">
+              <svg aria-hidden="true" focusable="false"><use href="#icon-paper"></use></svg>Paper
+            </a>
+            <a href="https://github.com/MiaoMeow98/GeoTRAM" target="_blank" rel="noopener noreferrer" aria-label="GeoTRAM code on GitHub">
+              <svg aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg>Code
+            </a>
+          </div>
           <!-- <p class="summary">GeoTRAM combines 2D point tracks with depth estimates to capture how points move through space over time.</p> -->
         </div>
       </article>
@@ -54,6 +98,14 @@
           <h3 id="dafic-title">Depth-guided Geometric Adaptation for Few-shot Image Classification</h3>
           <p class="authors"><strong>Zhiqi Miao</strong>, Estefanía Talavera, Weichuan Zhang, Jiapan Guo</p>
           <p class="venue">WACV 2027</p>
+          <div class="publication-links" aria-label="DAFIC resources">
+            <a href="https://arxiv.org/pdf/2610.28856" target="_blank" rel="noopener noreferrer" aria-label="DAFIC paper on arXiv">
+              <svg aria-hidden="true" focusable="false"><use href="#icon-paper"></use></svg>Paper
+            </a>
+            <a href="https://github.com/MiaoMeow98/DAFIC" target="_blank" rel="noopener noreferrer" aria-label="DAFIC code on GitHub">
+              <svg aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg>Code
+            </a>
+          </div>
           <!-- <p class="summary">DAFIC uses depth to help a classifier focus on image patches that belong to the object and discount distracting background details.</p> -->
         </div>
       </article>
@@ -100,6 +152,13 @@
       <h2 id="service-heading">Teaching &amp; Academic Service</h2>
       <p><strong>Teaching assistant</strong> for Pattern Recognition in Computer Science at the University of Groningen.</p>
       <p><strong>Reviewer</strong> for <em>Health Information Science and Systems</em>, ICPR 2026, the ECCV 2026 Video4Real Workshop, and VISAPP 2027.</p>
+    </section>
+
+    <section class="section" aria-labelledby="activities-heading">
+      <h2 id="activities-heading">Conferences &amp; Research Schools</h2>
+      <p><strong>Netherlands Conference on Computer Vision (NCCV).</strong> <a href="https://thenccv.github.io/2025/" target="_blank" rel="noopener noreferrer">2025</a>, <a href="https://thenccv.github.io/2026/" target="_blank" rel="noopener noreferrer">2026</a>, and 2027 (upcoming).</p>
+      <p><strong><a href="https://sites.google.com/view/appis-conference/home" target="_blank" rel="noopener noreferrer">International Conference on Applications of Intelligent Systems (APPIS).</a></strong> Las Palmas de Gran Canaria, Spain.</p>
+      <p><strong><a href="https://ivi.fnwi.uva.nl/ellis/events/winter-school-on-foundation-models-fomo-2027/" target="_blank" rel="noopener noreferrer">ELLIS Winter School on Foundation Models (FoMo) 2027.</a></strong> Amsterdam, the Netherlands · 9–12 March 2027 (upcoming).</p>
     </section>
   </main>
 </body>
